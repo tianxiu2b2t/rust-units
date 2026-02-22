@@ -19,6 +19,8 @@ const NS_PER_H: u128 = 60 * NS_PER_MIN;
 /// # 示例
 /// ```
 /// use std::time::Duration;
+/// use units_formatter::time::format_duration;
+///
 /// let d = Duration::from_secs(2);
 /// assert_eq!(format_duration(d, Some(2)), "2.00s");
 ///
